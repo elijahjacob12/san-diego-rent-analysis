@@ -1,0 +1,13 @@
+San Diego Rent Analysis - Data Notes
+
+Rows: 7,277
+Number of ZIP codes: 76
+Date range: 2015-01-31 to 2026-10-31
+Rent summary:
+  Min:     1,143
+  1st Qu.: 2,020
+  Median:  2,422
+  Mean:    2,502
+  3rd Qu.: 2,846
+  Max:     6,401
+  
