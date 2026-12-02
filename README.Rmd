@@ -1,0 +1,12 @@
+---
+title: "README"
+output: html_document
+---
+
+# San Diego Rent Analysis
+
+## Questions
+
+1. How much have rents risen across San Diego County ZIP codes since 2015?
+2. Which ZIP codes are the most and least expensive, and which grew fastest?
+3. How strongly is a ZIP code's rent related to its median household income?
