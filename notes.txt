@@ -11,3 +11,41 @@ Rent summary:
   3rd Qu.: 2,846
   Max:     6,401
   
+  QUESTION 1: Yearly average rent
+First year (2015) average rent: $1,801
+Latest year (2026) average rent: $3,021 (2026 covers Jan-Oct only)
+Percent change, 2015 to 2026: about 67.7%
+Largest yearly increases: 2021 (11.1%) and 2022 (15.5%)
+
+QUESTION 2: ZIP codes (latest month: 2026-10-31)
+Top 5 most expensive:
+  92014 San Diego      $6,096
+  92075 Solana Beach   $5,354
+  92007 Encinitas      $4,732
+  92118 Coronado       $4,621
+  92115 San Diego      $4,417
+
+Bottom 5 least expensive:
+  92020 El Cajon       $2,117
+  92105 San Diego      $2,184
+  92021 El Cajon       $2,252
+  91950 National City  $2,302
+  92113 San Diego      $2,306
+
+Fastest growing ZIP codes since 2015-01-31:
+  92054 Oceanside      111%
+  92115 San Diego      107%
+  92008 Carlsbad       104%
+  92109 San Diego      103%
+  92009 Carlsbad       98.4%
+
+Slowest growing ZIP codes (slowest last):
+  92129 San Diego      76.9%
+  91913 Chula Vista    75.5%
+  92108 San Diego      73.2%
+  92130 San Diego      70.8%
+  92101 San Diego      52.4%
+  (growth only includes ZIP codes with data from the start)
+
+SUMMARY
+Average rent in San Diego County rose from about $1,801 in 2015 to $3,021 in 2026, an increase of about 68%, with the biggest jumps in 2021 and 2022. In October 2026, ZIP code 92014 was the most expensive at about $6,096 a month, while 92020 in El Cajon was the cheapest at about $2,117. Among ZIP codes with data since 2015, Oceanside's 92054 grew the fastest at about 111%, and 92101 in San Diego grew the slowest at about 52%.
